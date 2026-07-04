@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Netflix 驗證碼</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="code-panel" aria-live="polite">
+        <p class="eyebrow">Netflix 驗證碼</p>
+        <button class="code-button" id="copyButton" type="button" aria-label="複製驗證碼">
+          <span id="codeValue">------</span>
+        </button>
+        <p class="time-label">收到時間</p>
+        <p class="time-value" id="timeValue">等待更新</p>
+        <p class="status" id="statusValue">連線中</p>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">已複製</div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
